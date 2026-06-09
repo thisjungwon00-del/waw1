@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAW 모임 초대장 - WORSHIP AND WORSHIP</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts (Noto Sans KR & Playfair Display for elegant serif accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #E5E1D9; /* 부드럽고 차분한 배경색 */
+    }
+    .serif-font {
+      font-family: 'Playfair Display', 'Noto Sans KR', serif;
+    }
+    /* 은은하게 차오르는 모던 베이지 그라데이션 */
+    .glow-bg {
+      background: radial-gradient(circle at 50% 30%, #FDFBF7 0%, #F7F3ED 100%);
+    }
+  </style>
+</head>
+<body class="text-[#3A3530] min-h-screen flex justify-center items-center p-0 sm:p-4 overflow-x-hidden">
+
+  <!-- Mobile Frame Container -->
+  <div class="w-full max-w-md glow-bg sm:rounded-3xl shadow-xl overflow-hidden border border-[#E5E1D9] flex flex-col min-h-screen sm:min-h-[850px] relative">
+    
+    <!-- Top Subtle Accent Line (싱그러운 세이지 그린 포인트 라인) -->
+    <div class="h-1.5 w-full bg-[#5F6F52]"></div>
+
+    <!-- Main Content Area (Scrollable) -->
+    <div class="flex-1 overflow-y-auto pb-12">
+      
+      <!-- HERO GRAPHIC SECTION -->
+      <section class="relative h-72 flex flex-col items-center justify-center text-center px-6 overflow-hidden pt-8">
+        <div class="relative z-10 px-6 py-8 rounded-2xl max-w-[280px] sm:max-w-xs">
+          <!-- 원래 브라운 컬러(#8E7D6A) 복원 -->
+          <p class="serif-font text-[#8E7D6A] font-bold tracking-[0.3em] text-[13px] mb-2 uppercase">예배 또 예배</p>
+          
+          <!-- WAW 타이포그래피 단정하고 묵직한 컬러 복원 -->
+          <h1 class="serif-font text-6xl font-black text-[#3A3530] tracking-widest leading-none mb-1 select-none">WAW</h1>
+          
+          <p class="text-[#7A746E] text-[10px] font-medium tracking-[0.25em] uppercase mt-2 select-none">WORSHIP AND WORSHIP</p>
+        </div>
+      </section>
+
+      <!-- CALL TO ACTION SUMMARY -->
+      <section class="pb-4 px-6 text-center">
+        <p class="text-base text-[#5A544E] font-light leading-relaxed">
+          함께 모여 또 한 번 뜨겁게 예배하고,<br>
+          하나님 나라를 위해 치열하게 고민할<br>
+          <span class="text-[#5F6F52] font-semibold border-b border-[#D4A373]/60 pb-0.5">동역자 청년들</span>을 초대합니다.
+        </p>
+      </section>
+
+      <!-- THEME SECTION -->
+      <section class="py-8 px-6 mx-5 my-6 bg-[#F2EEE6]/60 rounded-xl border border-[#E5E1D9] text-center relative overflow-hidden">
+        <p class="text-[11px] text-[#D4A373] font-bold uppercase tracking-widest mb-2">Gathering Theme</p>
+        <h2 class="text-xl font-bold text-[#3A3530] mb-4">주제 : 예배하는 리더</h2>
+        <p class="text-[#5A544E] text-sm font-light leading-relaxed max-w-xs mx-auto">
+          우리는 삶의 자리에서,<br>
+          그리고 사역의 자리에서 어떤 예배자로 서 있나요?<br>
+          리더이기 전에 참된 예배자가 되기 위한<br>
+          청년들의 나눔이 시작됩니다.
+        </p>
+      </section>
+
+      <!-- COUNTDOWN TIMER -->
+      <section class="py-4 px-6 text-center">
+        <h3 class="text-[11px] text-[#7A746E] tracking-wider mb-3 uppercase">첫 모임까지 남은 시간</h3>
+        <div class="grid grid-cols-4 gap-2 max-w-xs mx-auto">
+          <div class="bg-white/80 rounded-lg p-2 border border-[#E5E1D9]">
+            <span id="days" class="block text-2xl font-bold text-[#D4A373] serif-font">00</span>
+            <span class="text-[10px] text-[#7A746E]">일</span>
+          </div>
+          <div class="bg-white/80 rounded-lg p-2 border border-[#E5E1D9]">
+            <span id="hours" class="block text-2xl font-bold text-[#D4A373] serif-font">00</span>
+            <span class="text-[10px] text-[#7A746E]">시간</span>
+          </div>
+          <div class="bg-white/80 rounded-lg p-2 border border-[#E5E1D9]">
+            <span id="minutes" class="block text-2xl font-bold text-[#D4A373] serif-font">00</span>
+            <span class="text-[10px] text-[#7A746E]">분</span>
+          </div>
+          <div class="bg-white/80 rounded-lg p-2 border border-[#E5E1D9]">
+            <span id="seconds" class="block text-2xl font-bold text-[#D4A373] serif-font">00</span>
+            <span class="text-[10px] text-[#7A746E]">초</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- INFORMATION SECTION -->
+      <section class="py-6 px-6 space-y-4">
+        
+        <!-- Date Block (그린 톤 아이콘 적용) -->
+        <div class="flex items-start space-x-4 bg-white/50 p-4 rounded-xl border border-[#E5E1D9]">
+          <div class="text-[#5F6F52] mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          </div>
+          <div>
+            <h4 class="text-xs text-[#7A746E] font-medium">일시</h4>
+            <p class="text-base text-[#3A3530] font-semibold mt-0.5">2026. 06. 21 (주일) 오후 5:00</p>
+            <p class="text-[11px] text-[#5F6F52] font-light mt-1">매달 한번, 주일 예배 후에 모입니다.</p>
+          </div>
+        </div>
+
+        <!-- Location Block (네이버 및 카카오맵 브랜드별 배치) -->
+        <div class="flex items-start space-x-4 bg-white/50 p-4 rounded-xl border border-[#E5E1D9]">
+          <div class="text-[#5F6F52] mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="text-xs text-[#7A746E] font-medium">장소</h4>
+            <p class="text-base text-[#3A3530] font-semibold mt-0.5">담장너머교회</p>
+            <p class="text-xs text-[#5A544E] mt-0.5">부영로 10 2층</p>
+            
+            <div class="flex flex-wrap gap-2 mt-3.5">
+              <button onclick="copyAddress()" class="px-2.5 py-1.5 bg-[#F7F3ED] hover:bg-[#F2EEE6] text-[#5A544E] rounded-md text-xs transition duration-200 flex items-center space-x-1.5 border border-[#E5E1D9]">
+                <span>주소 복사</span>
+              </button>
+              <a href="https://map.naver.com/v5/search/%EB%8B%B4%EC%9E%A5%EB%84%88%EB%A8%B8%EA%B5%90%ED%9A%8C" target="_blank" class="px-2.5 py-1.5 bg-transparent border border-[#5F6F52] hover:bg-[#5F6F52]/5 text-[#5F6F52] font-semibold rounded-md text-xs transition duration-200 flex items-center space-x-1">
+                <span>네이버 지도</span>
+              </a>
+              <!-- 카카오 브랜드의 품격 있는 옐로우 컬러(#B38430) 스타일링 적용 -->
+              <a href="https://map.kakao.com/?q=%EB%8B%B4%EC%9E%A5%EB%84%88%EB%A8%B8%EA%B5%90%ED%9A%8C" target="_blank" class="px-2.5 py-1.5 bg-transparent border border-[#B38430] hover:bg-[#B38430]/5 text-[#B38430] font-semibold rounded-md text-xs transition duration-200 flex items-center space-x-1">
+                <span>카카오맵</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Target Block (그린 톤 아이콘 적용) -->
+        <div class="flex items-start space-x-4 bg-white/50 p-4 rounded-xl border border-[#E5E1D9]">
+          <div class="text-[#5F6F52] mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          </div>
+          <div>
+            <h4 class="text-xs text-[#7A746E] font-medium">참석 대상</h4>
+            <p class="text-sm text-[#3A3530] font-semibold mt-0.5">예배를 사랑하고 고민하는 청년 누구나</p>
+            <p class="text-[11px] text-[#7A746E] mt-0.5 leading-relaxed">각 교회의 청년 리더, 교사, 찬양팀원 및 예배를 갈망하는 자</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GOOGLE FORMS LINK 연동 버튼 섹션 (개설해주신 구글 폼 링크 연동 완료) -->
+      <section class="py-6 px-5 mx-5 bg-[#F7F3ED] rounded-xl border border-[#E5E1D9] text-center">
+        <h3 class="text-base font-bold text-[#3A3530] mb-2">모임 참여 신청하기</h3>
+        <p class="text-xs text-[#7A746E] mb-5 leading-relaxed">동역자 파악 및 원활한 사역 준비를 위해<br>아래 구글 폼을 통해 신청을 부탁드립니다! ✨</p>
+        
+        <a href="https://forms.gle/pxhbZVZVM1bWq5M57" target="_blank" class="block w-full py-3.5 bg-[#8E7D6A] hover:bg-[#7A746E] text-white font-bold rounded-lg text-sm transition duration-200 shadow-md">
+          참석 여부 등록하러 가기
+        </a>
+      </section>
+
+      <!-- UTILITY SECTION -->
+      <section class="py-6 px-6 text-center">
+        <button onclick="copyKakaoText()" class="inline-flex items-center space-x-2 bg-white/60 hover:bg-white text-[#5A544E] px-4 py-2 rounded-full border border-[#E5E1D9] text-xs transition duration-200">
+          <span>카톡 공유용 텍스트 전체 복사</span>
+        </button>
+      </section>
+      
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#F7F3ED] py-4 text-center border-t border-[#E5E1D9]">
+      <p class="serif-font text-[10px] text-[#A69F96] tracking-wider">© 2026 WAW (Worship And Worship). All Rights Reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Interactive Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 bg-[#3A3530] text-white text-xs px-4 py-2.5 rounded-full opacity-0 pointer-events-none transition-all duration-300 shadow-lg z-50">
+    <span id="toastMessage">주소가 복사되었습니다.</span>
+  </div>
+
+  <script>
+    // 2026.06.21 17:00:00 디데이 타이머 설정
+    const targetDate = new Date('2026-06-21T17:00:00+09:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      if (distance < 0) {
+        document.getElementById('days').innerHTML = "00";
+        document.getElementById('hours').innerHTML = "00";
+        document.getElementById('minutes').innerHTML = "00";
+        document.getElementById('seconds').innerHTML = "00";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('days').innerHTML = String(days).padStart(2, '0');
+      document.getElementById('hours').innerHTML = String(hours).padStart(2, '0');
+      document.getElementById('minutes').innerHTML = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').innerHTML = String(seconds).padStart(2, '0');
+    }
+    
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // 토스트 알림창 기능
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.innerText = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2500);
+    }
+
+    // 클립보드 복사 로직 (보안 브라우저 호환용)
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const textArea = document.createElement("textarea");
+      textArea.value = text;
+      textArea.style.position = "fixed";
+      textArea.style.opacity = "0";
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try { document.execCommand('copy'); } catch (err) {}
+      document.body.removeChild(textArea);
+    }
+
+    // 카카오맵 복사 및 주소 처리
+    function copyAddress() {
+      copyTextToClipboard('부영로 10 2층');
+      showToast('주소가 클립보드에 복사되었습니다.');
+    }
+
+    function copyKakaoText() {
+      const textToCopy = `[WAW : 예배 또 예배] 모임에 여러분을 초대합니다!
+
+우리는 삶의 자리에서, 
+그리고 사역의 자리에서 어떤 예배자로 서 있나요? 
+리더이기 전에 참된 예배자가 되기 위한 
+청년들의 나눔이 시작됩니다.
+
+함께 모여 또 한 번 뜨겁게 예배하고, 하나님 나라를 위해 치열하게 고민할 동역자들을 초대합니다.
+
+■ 주제 : 예배하는 리더
+■ 일시 : 2026.06.21(주일) 오후 5:00 (매달 한번, 주일 예배 후에 모입니다.)
+■ 장소 : 담장너머교회 (부영로 10, 2층)
+
+👇 참석 여부 등록하기
+https://forms.gle/pxhbZVZVM1bWq5M57`;
+
+      copyTextToClipboard(textToCopy);
+      showToast('초대 문구가 복사되었습니다!');
+    }
+  </script>
+</body>
+</html>
